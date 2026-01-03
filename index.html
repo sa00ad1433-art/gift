@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>هدية لشادن 🎁</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  overflow: hidden;
+}
+.card {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 25px;
+  padding: 40px;
+  max-width: 400px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.2);
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+.name {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+.message {
+  font-size: 22px;
+  margin-bottom: 30px;
+}
+.hearts {
+  font-size: 28px;
+  animation: float 2s infinite alternate;
+}
+.hidden {
+  display: none;
+}
+@keyframes float {
+  0% { transform: translateY(0px); }
+  100% { transform: translateY(-15px); }
+}
+.account-info {
+  font-size: 20px;
+  margin-top: 20px;
+  color: #333;
+  background: rgba(255,255,255,0.8);
+  padding: 15px;
+  border-radius: 15px;
+}
+</style>
+</head>
+<body>
+
+<div class="card" id="giftCard">
+  <div class="hearts">💙💙💙💙💙</div>
+  <div class="name">Shaden</div>
+  <div class="message">اتمنى لك سنة سعيدة بحياتك Shaden 🎁</div>
+  <div class="hearts">💙💙💙💙💙</div>
+</div>
+
+<div class="account-info hidden" id="accountInfo">
+  <strong>حساب PS Plus:</strong><br>
+  Email: example@email.com<br>
+  Password: ********
+</div>
+
+<script>
+const giftCard = document.getElementById('giftCard');
+const accountInfo = document.getElementById('accountInfo');
+
+giftCard.addEventListener('click', () => {
+  accountInfo.classList.remove('hidden');
+});
+</script>
+
+</body>
+</html>
